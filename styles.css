@@ -1,0 +1,89 @@
+body {
+    background: #ff989838;
+}
+
+div {
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+header {
+    background: rgba(180, 163, 163, 0.103);
+    padding: 10px;
+    width: 70%;
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+
+div.post {
+    background: white;
+}
+
+div.post img{
+    width: 70%;
+    height: 400px;
+    padding: 10px;
+    display: block;
+    margin: auto;
+}
+
+div.post .post-header div:first-child{
+    display: inline-block;
+    width: 80%;
+}
+
+div.post .post-header div:last-child{
+    display: inline-block;
+    width: 20%;
+    padding: 10px;
+    text-align: right;
+    color: rgb(24, 23, 23);
+}
+
+div.post h2 {
+    padding: 10px;
+    margin: 0;
+}
+
+div.post p {
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+
+div.container {
+    width: 900px;
+    margin: auto;
+}
+
+#div1 {
+	background-color: red;
+	width: 150px;
+	float: left;
+	height: 100px;
+	padding: 100px;
+	text-align: center;
+	border-radius: 50px;
+}
+#div2 {
+	background-color: blue;
+	height: 100px;
+	width: 150px;
+	padding: 25px;
+	color: white;
+	text-align: center;
+	overflow: hidden;
+	border-radius: 25px;
+}
+#div3 {
+	background-color: yellow;
+	height: 100px;
+	width: 150px;
+	padding: 25px;
+	color: white;
+	text-align: center;
+	overflow: hidden;
+	border-radius: 25px;
+}
